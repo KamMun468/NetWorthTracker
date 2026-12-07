@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fern Prairie Foods Case</title>
+<style>
+:root{
+  /* plan: printed exam packet on top (serif, ruled tables), answer sheet with amber boxes, then plain expandable explanations */
+  --bg:#f3f4f5; --paper:#ffffff; --ink:#1a2126; --muted:#5a666e; --line:#cfd6db; --soft:#eef1f3;
+  --accent:#1f6b5c; --accent-ink:#ffffff; --cell:#fff6d6; --cell-line:#d4b95a;
+  --good:#1c7a3e; --good-soft:#e3f4e8; --bad:#b3352d; --bad-soft:#fbe4e2;
+  --serif:Georgia,"Times New Roman",Times,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,Menlo,Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101517; --paper:#182024; --ink:#e3e9ec; --muted:#98a5ac; --line:#2e3a40; --soft:#1f292e;
+  --accent:#5cc9b1; --accent-ink:#082019; --cell:#352e15; --cell-line:#7a6828;
+  --good:#6fd394; --good-soft:#163322; --bad:#ff958c; --bad-soft:#3a1d1b; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#101517; --paper:#182024; --ink:#e3e9ec; --muted:#98a5ac; --line:#2e3a40; --soft:#1f292e;
+  --accent:#5cc9b1; --accent-ink:#082019; --cell:#352e15; --cell-line:#7a6828;
+  --good:#6fd394; --good-soft:#163322; --bad:#ff958c; --bad-soft:#3a1d1b; color-scheme:dark;}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+*{box-sizing:border-box}
+.page{max-width:820px;margin:0 auto;padding-inline:16px;padding-block:22px 64px}
+.top h1{font-size:25px;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+.top p{margin:0 0 8px;color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.jump a{font:500 14px var(--sans);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:5px 12px;background:var(--paper)}
+.paper{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:22px 22px 26px;margin:18px 0;font:16px/1.55 var(--serif);box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.paper h2{font:700 21px/1.25 var(--serif);text-align:center;margin:0 0 2px}
+.paper .ital{font-style:italic;text-align:center;color:var(--muted);margin:0 0 14px;font-size:15px}
+.paper h3{font:700 17.5px/1.3 var(--serif);margin:26px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--ink)}
+.paper h4{font:700 15.5px var(--serif);margin:16px 0 4px}
+.paper p{margin:8px 0}
+.paper ol.qs{list-style:none;padding:0;margin:10px 0}
+.paper ol.qs li{margin:9px 0;padding-left:3.1em;text-indent:-3.1em}
+.paper ol.qs b{display:inline-block;min-width:2.9em;text-indent:0}
+.tag{font:13px var(--mono);white-space:nowrap}
+.opt{display:inline-block;margin-right:18px;white-space:nowrap}
+.tw{overflow-x:auto;margin:8px 0}
+.paper table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.paper th{background:var(--soft);font-weight:700;text-align:left;padding:5px 8px;border:1px solid var(--line)}
+.paper td{padding:5px 8px;border:1px solid var(--line);vertical-align:top}
+.paper td.r,.paper th.r{text-align:right;white-space:nowrap}
+.paper td:first-child{min-width:9.5em}
+.paper tr.t td{font-weight:700}
+.note{font-size:14.5px;color:var(--muted)}
+.fine{font-size:13px;color:var(--muted);text-align:center;margin-top:20px}
+</style>
+<main class="page">
+<header class="top">
+  <h1>Fern Prairie Foods: a practice case</h1>
+  <p>A made-up case in the final's format: one small food company, four sections, each with its own numbers, and final answers on an Answer Sheet. It is practice, not a question from the final.</p>
+  <p>Work the packet on scratch paper, fill in the Answer Sheet and press Check. Then open any item under "How every number was found" to see which facts to use, which to ignore, and each step.</p>
+  <nav class="jump"><a href="#packet">Case packet</a><a href="#answers">Answer Sheet</a><a href="#explain">How every number was found</a></nav>
+</header>
+
+<article class="paper" id="packet">
+  <h2>ACCT 231 Practice Case: Fern Prairie Foods</h2>
+  <p class="ital">Practice only. Made-up company and numbers in the format of the final exam.</p>
+  <p>Fern Prairie Foods is a small specialty food maker in Clark County, Washington. It makes jams, syrups, granola, kettle corn and baked goods, and sells them to grocery stores and at farmers markets. Each section below looks at a different product line or period and uses its own numbers, so a mistake in one section never carries into another. The packet includes more facts than you need. Write final answers only on the Answer Sheet.</p>
+  <p class="note">Formats: [$] whole dollars · [$0.00] to the cent · [0.0%] percent, one decimal · [0.00] two decimals · [#] whole number. Variances need F or U. A decrease takes a minus sign. Multiple choice: write the letter.</p>
+
+  <h3>Section 1 — Cost-volume-profit · 25 points</h3>
+  <p>Fern Prairie is launching <b>Marionberry Jam</b> in a 12-oz jar. It will sell for <b>$10.00</b> a jar. The owner expects to sell <b>25,000 jars</b> a year. The kitchen can make up to <b>32,000 jars</b> a year. The income tax rate is <b>25%</b>. The owner's cost notes:</p>
+  <div class="tw"><table>
+    <tr><th>Cost</th><th>Owner's note</th></tr>
+    <tr><td>Fruit, sugar and pectin</td><td>$2.25 a jar</td></tr>
+    <tr><td>Jar, lid and label</td><td>$0.65 a jar</td></tr>
+    <tr><td>Kitchen staff</td><td>paid $0.90 for each jar they fill</td></tr>
+    <tr><td>Sales commission</td><td>6% of the selling price, on every jar</td></tr>
+    <tr><td>Steam-kettle electricity</td><td>$150 a month, plus $0.10 a jar</td></tr>
+    <tr><td>Kitchen rent</td><td>$1,800 a month</td></tr>
+    <tr><td>Production manager</td><td>$3,500 a month salary</td></tr>
+    <tr><td>Kettle and equipment depreciation</td><td>$9,200 a year</td></tr>
+    <tr><td>Insurance</td><td>$2,400 a year</td></tr>
+    <tr><td>Market research study</td><td>$4,000, paid last spring</td></tr>
+  </table></div>
+  <ol class="qs">
+    <li><b>1.1</b> For each cost, write the letter. A letter may be used more than once.<br><span class="opt">(A) Variable</span><span class="opt">(B) Fixed</span><span class="opt">(C) Mixed</span><span class="opt">(D) Leave out (sunk)</span><br>(a) Kitchen staff &nbsp; (b) Production manager &nbsp; (c) Steam-kettle electricity &nbsp; (d) Market research study</li>
+    <li><b>1.2</b> Variable cost per jar. <span class="tag">[$0.00]</span></li>
+    <li><b>1.3</b> Total fixed costs for the year. <span class="tag">[$]</span></li>
+    <li><b>1.4</b> (a) Contribution margin per jar <span class="tag">[$0.00]</span> (b) Contribution margin ratio <span class="tag">[0.0%]</span></li>
+    <li><b>1.5</b> Break-even point: (a) jars <span class="tag">[#]</span> (b) sales dollars <span class="tag">[$]</span></li>
+    <li><b>1.6</b> Jars needed to earn $16,500 after income tax. <span class="tag">[#]</span></li>
+    <li><b>1.7</b> Margin of safety at expected sales: (a) in dollars <span class="tag">[$]</span> (b) as a % of expected sales <span class="tag">[0.0%]</span></li>
+    <li><b>1.8</b> (a) Degree of operating leverage at expected sales <span class="tag">[0.00]</span> (b) If jar sales rise 10%, by what percent will operating income rise? <span class="tag">[0.0%]</span></li>
+    <li><b>1.9</b> Next year Fern Prairie will also sell Marionberry Syrup at $12.00 a bottle, with variable cost of $6.10 a bottle. Jam and syrup will sell in a fixed mix of 3 jars of jam for every 1 bottle of syrup, and total fixed costs will be $112,000. Break-even: (a) jars of jam <span class="tag">[#]</span> (b) bottles of syrup <span class="tag">[#]</span></li>
+    <li><b>1.10</b> A grocery chain offers to buy 3,000 jars this year under its own label at $6.25 a jar. No sales commission is paid on this order. The private label costs $0.20 more per jar, and setting up the label run costs $1,500 once. Regular sales would not change. (a) By how much would accepting change operating income? <span class="tag">[$]</span> (b) Accept or reject?</li>
+  </ol>
+
+  <h3>Section 2 — Budgeting · 30 points</h3>
+  <h4>Part A (fill in). Hazelnut Granola, 1-lb bag: April budget</h4>
+  <div class="tw"><table>
+    <tr><th colspan="2">Sales and finished goods</th></tr>
+    <tr><td>Budgeted sales</td><td>April 8,000 bags · May 10,000 bags · price $7.50 a bag</td></tr>
+    <tr><td>Ending finished goods</td><td>15% of next month's sales</td></tr>
+    <tr><td>Finished goods on hand April 1</td><td>1,300 bags, carried at the same unit cost as April production</td></tr>
+    <tr><th colspan="2">Raw materials (oat and hazelnut mix)</th></tr>
+    <tr><td>Material per bag</td><td>1.5 lb at $1.20 per lb</td></tr>
+    <tr><td>Ending raw materials</td><td>20% of next month's production needs</td></tr>
+    <tr><td>May production budget</td><td>10,400 bags</td></tr>
+    <tr><td>Raw materials on hand April 1</td><td>2,800 lb</td></tr>
+    <tr><th colspan="2">Labor and overhead</th></tr>
+    <tr><td>Direct labor</td><td>0.05 hour per bag at $20.00 an hour</td></tr>
+    <tr><td>Variable manufacturing overhead</td><td>$6.00 per direct labor-hour</td></tr>
+  </table></div>
+  <div class="tw"><table>
+    <tr><th>Fixed costs for April</th><th class="r">Amount</th></tr>
+    <tr><td>Factory supervisor salary</td><td class="r">$4,500</td></tr>
+    <tr><td>Factory rent</td><td class="r">$3,600</td></tr>
+    <tr><td>Depreciation on factory equipment</td><td class="r">$1,650</td></tr>
+    <tr><td>Factory insurance</td><td class="r">$500</td></tr>
+    <tr><td>Sales office rent</td><td class="r">$1,200</td></tr>
+    <tr><td>Depreciation on delivery van</td><td class="r">$400</td></tr>
+  </table></div>
+  <p>Selling and administrative expenses are $0.40 per bag sold plus $9,000 of fixed costs for the month. The $9,000 already includes the sales office rent and the delivery van depreciation.</p>
+  <ol class="qs">
+    <li><b>2.1</b> Units to produce in April. <span class="tag">[#]</span></li>
+    <li><b>2.2</b> (a) Raw materials purchases in April <span class="tag">[$]</span> (b) Ending raw materials inventory, April 30 <span class="tag">[$]</span></li>
+    <li><b>2.3</b> Total manufacturing overhead for April. <span class="tag">[$]</span></li>
+    <li><b>2.4</b> Unit product cost under absorption costing. <span class="tag">[$0.00]</span></li>
+    <li><b>2.5</b> (a) Ending finished goods inventory <span class="tag">[$]</span> (b) Cost of goods sold <span class="tag">[$]</span> (c) Budgeted operating income for April <span class="tag">[$]</span></li>
+  </ol>
+  <h4>Part B (multiple choice). Cash budget: each question has its own numbers</h4>
+  <ol class="qs">
+    <li><b>2.6</b> Snack sales were $40,000 in June, $50,000 in July and $60,000 in August. Customers pay 30% in the month of sale, 60% the next month and 10% the month after. How much cash is collected in August?<br><span class="opt">(A) $44,000</span><span class="opt">(B) $48,000</span><span class="opt">(C) $52,000</span><span class="opt">(D) $56,000</span><span class="opt">(E) $60,000</span></li>
+    <li><b>2.7</b> In August the company paid $12,000 of wages and $3,000 of rent, recorded $2,500 of depreciation, and bought a new mixer for $8,000 cash. What are total cash payments for these items in August?<br><span class="opt">(A) $12,000</span><span class="opt">(B) $15,000</span><span class="opt">(C) $17,500</span><span class="opt">(D) $23,000</span><span class="opt">(E) $25,500</span></li>
+    <li><b>2.8</b> September begins with $9,400 of cash. Collections are $52,000 and cash payments are $66,300. The bank requires a $10,000 minimum balance and lends only in multiples of $1,000. How much must be borrowed?<br><span class="opt">(A) $4,900</span><span class="opt">(B) $10,000</span><span class="opt">(C) $14,000</span><span class="opt">(D) $14,900</span><span class="opt">(E) $15,000</span></li>
+  </ol>
+
+  <h3>Section 3 — Performance evaluation · 25 points</h3>
+  <h4>Part A. Kettle Corn line, October</h4>
+  <div class="tw"><table>
+    <tr><th></th><th class="r">Planning budget</th><th class="r">Actual results</th></tr>
+    <tr><td>Bags sold</td><td class="r">20,000</td><td class="r">23,000</td></tr>
+    <tr><td>Selling price per bag</td><td class="r">$4.00</td><td class="r"></td></tr>
+    <tr><td>Variable cost per bag</td><td class="r">$1.60</td><td class="r"></td></tr>
+    <tr><td>Sales revenue</td><td class="r"></td><td class="r">$89,700</td></tr>
+    <tr><td>Variable costs</td><td class="r"></td><td class="r">$39,100</td></tr>
+    <tr><td>Fixed costs</td><td class="r">$22,000</td><td class="r">$22,800</td></tr>
+  </table></div>
+  <ol class="qs">
+    <li><b>3.1</b> Flexible budget at the actual volume: (a) sales revenue (b) variable costs (c) operating income <span class="tag">[$]</span></li>
+    <li><b>3.2</b> Sales-volume variances: (a) sales revenue (b) variable costs (c) operating income <span class="tag">[$] F or U</span></li>
+    <li><b>3.3</b> Flexible-budget variances: (a) sales revenue (b) variable costs (c) operating income <span class="tag">[$] F or U</span></li>
+    <li><b>3.4</b> Which variance should be used to judge how well the kettle corn manager controlled selling prices and spending?<br><span class="opt">(A) The sales-volume variance</span><span class="opt">(B) The flexible-budget variance</span></li>
+  </ol>
+  <h4>Part B. Snack Division, last year</h4>
+  <div class="tw"><table>
+    <tr><th>Income statement</th><th class="r">Amount</th></tr>
+    <tr><td>Sales</td><td class="r">$3,600,000</td></tr>
+    <tr><td>Cost of goods sold</td><td class="r">2,160,000</td></tr>
+    <tr class="t"><td>Gross margin</td><td class="r">1,440,000</td></tr>
+    <tr><td>Selling and administrative expenses</td><td class="r">1,080,000</td></tr>
+    <tr><td>Gain on sale of land</td><td class="r">40,000</td></tr>
+    <tr><td>Interest expense</td><td class="r">(25,000)</td></tr>
+    <tr class="t"><td>Income before taxes</td><td class="r">375,000</td></tr>
+    <tr><td>Income tax expense</td><td class="r">(93,750)</td></tr>
+    <tr class="t"><td>Net income</td><td class="r">$281,250</td></tr>
+  </table></div>
+  <div class="tw"><table>
+    <tr><th>Balance sheet (assets)</th><th class="r">Beginning of year</th><th class="r">End of year</th></tr>
+    <tr><td>Cash</td><td class="r">$120,000</td><td class="r">$140,000</td></tr>
+    <tr><td>Accounts receivable</td><td class="r">300,000</td><td class="r">340,000</td></tr>
+    <tr><td>Inventory</td><td class="r">260,000</td><td class="r">300,000</td></tr>
+    <tr><td>Plant and equipment, net</td><td class="r">1,220,000</td><td class="r">1,320,000</td></tr>
+    <tr><td>Land held for a future plant</td><td class="r">250,000</td><td class="r">250,000</td></tr>
+    <tr><td>Marketable securities</td><td class="r">100,000</td><td class="r">100,000</td></tr>
+    <tr class="t"><td>Total assets</td><td class="r">$2,250,000</td><td class="r">$2,450,000</td></tr>
+  </table></div>
+  <p>The company's required rate of return is <b>12%</b>. The division manager proposes a new packaging line that costs <b>$500,000</b> and would add <b>$75,000</b> of operating income a year. The manager's bonus is based on ROI.</p>
+  <p class="note">ROI = operating income ÷ average operating assets. Residual income = operating income − (required rate of return × average operating assets).</p>
+  <ol class="qs">
+    <li><b>3.5</b> Division operating income. <span class="tag">[$]</span></li>
+    <li><b>3.6</b> Average operating assets. <span class="tag">[$]</span></li>
+    <li><b>3.7</b> (a) Division ROI <span class="tag">[0.0%]</span> (b) Division residual income <span class="tag">[$]</span></li>
+    <li><b>3.8</b> The packaging line on its own: (a) ROI <span class="tag">[0.0%]</span> (b) residual income <span class="tag">[$]</span></li>
+    <li><b>3.9</b> (a) Would a manager whose bonus is based on ROI accept or reject the packaging line? (b) Should the company accept or reject it? (c) Division residual income with the packaging line <span class="tag">[$]</span></li>
+  </ol>
+  <h4>Part C (multiple choice). Responsibility centers</h4>
+  <p>For 3.10, write the letter: <span class="opt">(A) Cost center</span><span class="opt">(B) Profit center</span><span class="opt">(C) Investment center</span></p>
+  <ol class="qs">
+    <li><b>3.10</b> (a) The quality-control lab manager controls the lab's supplies and staff costs. (b) The farmers-market booth manager sets booth prices and controls booth costs; headquarters buys all equipment. (c) The Snack Division president decides whether to buy the new packaging line.</li>
+    <li><b>3.11</b> Which measure fits the Snack Division president?<br><span class="opt">(A) Actual costs compared with budget</span><span class="opt">(B) Operating income</span><span class="opt">(C) ROI or residual income</span></li>
+  </ol>
+
+  <h3>Section 4 — Relevant costs and decisions · 20 points</h3>
+  <p>Five separate situations. Decide what the company should do and give the number asked for.</p>
+  <h4>Situation 1</h4>
+  <p>The bakery makes 10,000 gift boxes a year. Cost per box: materials $1.10, labor $0.60, variable overhead $0.30, fixed overhead $1.00, total $3.00. Of the $10,000 of fixed overhead, $4,000 is a part-time supervisor who would be let go if the boxes were bought. The rest is allocated building cost. A supplier offers the same boxes at $2.50 each.</p>
+  <ol class="qs"><li><b>4.1</b> (a) By how much would buying the boxes change annual operating income? <span class="tag">[$]</span> (b) Make or buy?</li></ol>
+  <h4>Situation 2</h4>
+  <p>Last year the salsa line had sales of $120,000 and variable expenses of $78,000. Its equipment lease and part-time cook, $30,000 a year, would end if the line were closed. It is also charged $18,000 of allocated company overhead, so it reported a $6,000 loss.</p>
+  <ol class="qs"><li><b>4.2</b> (a) By how much would dropping the salsa line change company operating income? <span class="tag">[$]</span> (b) Keep or drop?</li></ol>
+  <h4>Situation 3</h4>
+  <p>The company has 6,000 lb of roasted hazelnuts. Roasting cost $9,000. The nuts can be sold now at $5.00 a lb, or ground into hazelnut butter that sells for $7.60 a lb. Grinding and jarring cost $2.00 a lb, plus $1,800 to rent a grinder.</p>
+  <ol class="qs"><li><b>4.3</b> (a) By how much would making hazelnut butter change operating income? <span class="tag">[$]</span> (b) Sell now or process further?</li></ol>
+  <h4>Situation 4</h4>
+  <p>The bakery's oven is available 590 hours this month, and every product needs oven time. Fixed costs do not change with the product mix.</p>
+  <div class="tw"><table>
+    <tr><th>Per unit</th><th class="r">Price</th><th class="r">Variable cost</th><th class="r">Allocated fixed cost</th><th class="r">Oven hours</th><th class="r">Max demand</th></tr>
+    <tr><td>Scones (dozen)</td><td class="r">$18.00</td><td class="r">$9.00</td><td class="r">$3.00</td><td class="r">0.5</td><td class="r">400</td></tr>
+    <tr><td>Fruit pies</td><td class="r">$24.00</td><td class="r">$12.00</td><td class="r">$3.00</td><td class="r">1.5</td><td class="r">300</td></tr>
+    <tr><td>Bread (case of 6)</td><td class="r">$15.00</td><td class="r">$6.00</td><td class="r">$3.00</td><td class="r">0.75</td><td class="r">400</td></tr>
+  </table></div>
+  <ol class="qs"><li><b>4.4</b> (a) Which product should get oven time first? <span class="opt">(A) Scones</span><span class="opt">(B) Fruit pies</span><span class="opt">(C) Bread</span> (b) How many fruit pies should be made? <span class="tag">[#]</span> (c) Total contribution margin from the best mix <span class="tag">[$]</span></li></ol>
+  <h4>Situation 5</h4>
+  <p>The granola line runs one 8-hour shift a day. Capacity per hour: mixing 400 bags, baking 250 bags, cooling 300 bags, packing 350 bags.</p>
+  <ol class="qs"><li><b>4.5</b> (a) Which step limits output? <span class="opt">(A) Mixing</span><span class="opt">(B) Baking</span><span class="opt">(C) Cooling</span><span class="opt">(D) Packing</span> (b) Bags per shift now <span class="tag">[#]</span> (c) A new packing machine would add 100 bags an hour at packing. By how many bags per shift would output change? <span class="tag">[#]</span> (d) Instead, a second oven would add 120 bags an hour at baking. New bags per shift <span class="tag">[#]</span></li></ol>
+  <p class="fine">Fern Prairie Foods practice case · made-up company and numbers</p>
+</article>
+<style>
+.sheet{font-family:var(--sans)}
+.sheet h2{font:700 20px/1.25 var(--serif)}
+.sheet .secn{font:700 15px var(--serif);margin:18px 0 6px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:3.6em 1fr auto;gap:4px 10px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--line)}
+.row .bx{font:600 14px var(--mono)}
+.row .lb{font-size:14.5px;min-width:0}
+.row .lb .tag{color:var(--muted)}
+.row .ctl{display:flex;gap:6px;align-items:center}
+.row input,.row select{font:500 15px var(--mono);padding:6px 8px;border:1px solid var(--cell-line);background:var(--cell);color:var(--ink);border-radius:5px}
+.row input{width:130px;text-align:right}
+.row select{font-family:var(--sans)}
+.row .fb{grid-column:2/-1;font-size:13.5px;color:var(--muted)}
+.row .fb:empty{display:none}
+.row .fb a{color:var(--accent)}
+.row.ok{background:var(--good-soft)}
+.row.no{background:var(--bad-soft)}
+.row.ok .bx{color:var(--good)}.row.no .bx{color:var(--bad)}
+@media (max-width:540px){.row{grid-template-columns:3.2em 1fr}.row .ctl{grid-column:2}.row input{width:150px}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+.btn{font:500 15px var(--sans);padding:8px 14px;border-radius:7px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.score{font-weight:700;margin-left:auto}
+</style>
+<article class="paper sheet" id="answers">
+  <h2>Answer Sheet</h2>
+  <p class="note" style="text-align:center;margin-top:0">Type each final answer in the format shown. Check marks each box right or wrong; the explanation link opens the steps.</p>
+  <div id="sheet"></div>
+  <div class="bar"><button type="button" class="btn pri" id="check">Check answers</button><button type="button" class="btn" id="clear">Clear</button><span class="score" id="score" aria-live="polite"></span></div>
+</article>
+<style>
+.xh{font:700 22px/1.25 var(--sans);margin:34px 0 4px}
+.xsub{color:var(--muted);margin:0 0 10px}
+.xsec{font:700 17px var(--sans);margin:22px 0 6px;color:var(--ink)}
+details.x{background:var(--paper);border:1px solid var(--line);border-radius:8px;margin:8px 0;scroll-margin-top:12px}
+details.x[open]{border-color:var(--accent)}
+details.x>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:start;padding:11px 14px}
+details.x>summary::-webkit-details-marker{display:none}
+details.x>summary::after{content:"+";font:500 20px/1 var(--mono);color:var(--accent);padding-top:2px}
+details.x[open]>summary::after{content:"−"}
+.xn{font:600 13px var(--mono);color:var(--accent);padding-top:3px;min-width:4.4em}
+.xt{display:block;font-weight:600}
+.xc{display:block;font-size:14px;color:var(--muted)}
+.xb{padding:2px 16px 16px;border-top:1px solid var(--line)}
+.xb h5{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.xb ul{margin:4px 0;padding-left:20px}
+.xb li{margin:3px 0}
+.concept{background:var(--soft);border-radius:6px;padding:8px 11px;margin-top:12px;font-size:15px}
+.step{display:grid;grid-template-columns:minmax(110px,200px) 1fr auto;gap:2px 12px;padding:6px 0;border-bottom:1px dashed var(--line);align-items:baseline;font-size:14.5px}
+.step .se{font:13px var(--mono);color:var(--muted);overflow-wrap:anywhere;min-width:0}
+.step .sv{font:600 14px var(--mono);text-align:right;white-space:nowrap}
+@media (max-width:540px){.step{grid-template-columns:1fr auto}.step .se{grid-column:1/-1;order:3}}
+.ans{background:var(--good-soft);border-radius:6px;padding:8px 11px;margin-top:12px;font-size:15px}
+.ans b{font-family:var(--mono)}
+.watch{background:var(--bad-soft);border-radius:6px;padding:8px 11px;margin-top:10px;font-size:14.5px}
+.xb table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.xb th{text-align:left;font-size:12.5px;color:var(--muted);padding:5px 7px;border-bottom:2px solid var(--line);white-space:nowrap}
+.xb td{padding:5px 7px;border-bottom:1px solid var(--line)}
+.xb td.r,.xb th.r{text-align:right;font-family:var(--mono);white-space:nowrap}
+.xb tr.t td{font-weight:700}
+.xb tr.dim td{color:var(--muted)}
+.F{color:var(--good);font-weight:700}.U{color:var(--bad);font-weight:700}
+</style>
+<section id="explain">
+  <h2 class="xh">How every number was found</h2>
+  <p class="xsub">Tap an item to open it: the idea behind it, the facts to use and ignore, each step, and the answer.</p>
+  <div class="bar" style="margin-top:0"><button type="button" class="btn" id="openAll">Open all</button><button type="button" class="btn" id="closeAll">Close all</button></div>
+  <div id="xlist"></div>
+</section>
+</main>
+<script>
+'use strict';
+/* ---------- helpers ---------- */
+const grp = (n, d) => { const t = Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }); return (n < 0 ? '−' : '') + t; };
+const F = {
+  usd0: n => (n < 0 ? '−$' : '$') + grp(Math.abs(n), 0), usd2: n => (n < 0 ? '−$' : '$') + grp(Math.abs(n), 2),
+  pct1: n => grp(n * 100, 1) + '%', n2: n => grp(n, 2), int: n => grp(n, 0),
+};
+const TAG = { usd0: '[$]', usd2: '[$0.00]', pct1: '[0.0%]', n2: '[0.00]', int: '[#]' };
+const TOL = { usd0: 0.5, usd2: 0.005, pct1: 0.0005, n2: 0.005, int: 0.5 };
+const parseNum = s => {
+  let t = String(s == null ? '' : s).trim(), neg = false;
+  if (/^\(.*\)$/.test(t)) { neg = true; t = t.slice(1, -1); }
+  t = t.replace(/[$,%\s]/g, '').replace(/[−–]/g, '-');
+  if (t === '' || t === '-') return NaN;
+  const n = Number(t); return neg ? -n : n;
+};
+const S = (l, e, v) => `<div class="step"><span class="sl">${l}</span><span class="se">${e}</span><span class="sv">${v}</span></div>`;
+const TB = (head, rows, al) => '<div class="tw"><table><tr>' + head.map((h, i) => `<th class="${al[i] === 'r' ? 'r' : ''}">${h}</th>`).join('') + '</tr>' +
+  rows.map(r => { const o = Array.isArray(r) ? { c: r } : r; return `<tr class="${o.cls || ''}">` + o.c.map((c, i) => `<td class="${al[i] === 'r' ? 'r' : ''}">${c}</td>`).join('') + '</tr>'; }).join('') + '</table></div>';
+const AB = ['A', 'B'], ABC = ['A', 'B', 'C'], ABCD = ['A', 'B', 'C', 'D'], ABCDE = ['A', 'B', 'C', 'D', 'E'];
+
+/* ---------- answer key: box, label, type, answer, choices, explanation id ---------- */
+const KEY = [
+  { s: 'Section 1 · Cost-volume-profit' },
+  ['1.1a', 'Kitchen staff', 'ch', 'A', ABCD, 'x11'], ['1.1b', 'Production manager', 'ch', 'B', ABCD, 'x11'], ['1.1c', 'Steam-kettle electricity', 'ch', 'C', ABCD, 'x11'], ['1.1d', 'Market research study', 'ch', 'D', ABCD, 'x11'],
+  ['1.2', 'Variable cost per jar', 'usd2', 4.5, 0, 'x11'], ['1.3', 'Total fixed costs for the year', 'usd0', 77000, 0, 'x11'],
+  ['1.4a', 'CM per jar', 'usd2', 5.5, 0, 'x14'], ['1.4b', 'CM ratio', 'pct1', 0.55, 0, 'x14'],
+  ['1.5a', 'Break-even jars', 'int', 14000, 0, 'x15'], ['1.5b', 'Break-even sales dollars', 'usd0', 140000, 0, 'x15'],
+  ['1.6', 'Jars for $16,500 after tax', 'int', 18000, 0, 'x16'],
+  ['1.7a', 'Margin of safety, dollars', 'usd0', 110000, 0, 'x17'], ['1.7b', 'Margin of safety, %', 'pct1', 0.44, 0, 'x17'],
+  ['1.8a', 'Degree of operating leverage', 'n2', 137500 / 60500, 0, 'x18'], ['1.8b', '% rise in operating income', 'pct1', 0.1 * 137500 / 60500, 0, 'x18'],
+  ['1.9a', 'Break-even jars of jam', 'int', 15000, 0, 'x19'], ['1.9b', 'Break-even bottles of syrup', 'int', 5000, 0, 'x19'],
+  ['1.10a', 'Change in operating income', 'usd0', 4950, 0, 'x110'], ['1.10b', 'Accept or reject', 'ch', 'Accept', ['Accept', 'Reject'], 'x110'],
+  { s: 'Section 2 · Budgeting' },
+  ['2.1', 'Units to produce', 'int', 8200, 0, 'x21'], ['2.2a', 'Raw materials purchases', 'usd0', 15144, 0, 'x22'], ['2.2b', 'Ending raw materials', 'usd0', 3744, 0, 'x22'],
+  ['2.3', 'Total manufacturing overhead', 'usd0', 12710, 0, 'x23'], ['2.4', 'Unit product cost', 'usd2', 4.35, 0, 'x24'],
+  ['2.5a', 'Ending finished goods', 'usd0', 6525, 0, 'x25'], ['2.5b', 'Cost of goods sold', 'usd0', 34800, 0, 'x25'], ['2.5c', 'Budgeted operating income', 'usd0', 13000, 0, 'x25'],
+  ['2.6', 'Cash collected in August', 'ch', 'C', ABCDE, 'x26'], ['2.7', 'Total cash payments', 'ch', 'D', ABCDE, 'x27'], ['2.8', 'Amount to borrow', 'ch', 'E', ABCDE, 'x28'],
+  { s: 'Section 3 · Performance evaluation' },
+  ['3.1a', 'Flexible budget revenue', 'usd0', 92000, 0, 'x31'], ['3.1b', 'Flexible budget variable costs', 'usd0', 36800, 0, 'x31'], ['3.1c', 'Flexible budget operating income', 'usd0', 33200, 0, 'x31'],
+  ['3.2a', 'Sales-volume variance: revenue', 'var', [12000, 'F'], 0, 'x32'], ['3.2b', 'Sales-volume variance: variable costs', 'var', [4800, 'U'], 0, 'x32'], ['3.2c', 'Sales-volume variance: operating income', 'var', [7200, 'F'], 0, 'x32'],
+  ['3.3a', 'Flexible-budget variance: revenue', 'var', [2300, 'U'], 0, 'x32'], ['3.3b', 'Flexible-budget variance: variable costs', 'var', [2300, 'U'], 0, 'x32'], ['3.3c', 'Flexible-budget variance: operating income', 'var', [5400, 'U'], 0, 'x32'],
+  ['3.4', 'Variance that judges the manager', 'ch', 'B', AB, 'x34'],
+  ['3.5', 'Division operating income', 'usd0', 360000, 0, 'x35'], ['3.6', 'Average operating assets', 'usd0', 2000000, 0, 'x36'],
+  ['3.7a', 'Division ROI', 'pct1', 0.18, 0, 'x37'], ['3.7b', 'Division residual income', 'usd0', 120000, 0, 'x37'],
+  ['3.8a', 'Packaging line ROI', 'pct1', 0.15, 0, 'x38'], ['3.8b', 'Packaging line residual income', 'usd0', 15000, 0, 'x38'],
+  ['3.9a', 'ROI-bonus manager', 'ch', 'Reject', ['Accept', 'Reject'], 'x39'], ['3.9b', 'Company', 'ch', 'Accept', ['Accept', 'Reject'], 'x39'], ['3.9c', 'Division RI with the line', 'usd0', 135000, 0, 'x39'],
+  ['3.10a', 'Quality-control lab', 'ch', 'A', ABC, 'x310'], ['3.10b', 'Farmers-market booth', 'ch', 'B', ABC, 'x310'], ['3.10c', 'Snack Division president', 'ch', 'C', ABC, 'x310'], ['3.11', 'Measure for the division president', 'ch', 'C', ABC, 'x310'],
+  { s: 'Section 4 · Relevant costs and decisions' },
+  ['4.1a', 'Change in income from buying', 'usd0', -1000, 0, 'x41'], ['4.1b', 'Make or buy', 'ch', 'Make', ['Make', 'Buy'], 'x41'],
+  ['4.2a', 'Change in income if dropped', 'usd0', -12000, 0, 'x42'], ['4.2b', 'Keep or drop', 'ch', 'Keep', ['Keep', 'Drop'], 'x42'],
+  ['4.3a', 'Change in income from processing', 'usd0', 1800, 0, 'x43'], ['4.3b', 'Sell now or process further', 'ch', 'Process further', ['Sell now', 'Process further'], 'x43'],
+  ['4.4a', 'First in line for the oven', 'ch', 'A', ABC, 'x44'], ['4.4b', 'Fruit pies to make', 'int', 60, 0, 'x44'], ['4.4c', 'Total contribution margin', 'usd0', 7920, 0, 'x44'],
+  ['4.5a', 'Step that limits output', 'ch', 'B', ABCD, 'x45'], ['4.5b', 'Bags per shift now', 'int', 2000, 0, 'x45'], ['4.5c', 'Change from the packing machine', 'int', 0, 0, 'x45'], ['4.5d', 'Bags per shift with the second oven', 'int', 2400, 0, 'x45'],
+];
+
+/* ---------- explanations ---------- */
+const X = [
+  { s: 'Section 1 · Cost-volume-profit' },
+  { id: 'x11', n: '1.1–1.3', t: 'Sorting the owner\'s cost notes', c: 'Cost behavior: variable, fixed, mixed, sunk',
+    concept: 'Every CVP answer starts from two totals: <b>variable cost per unit</b> and <b>fixed costs per year</b>. A variable cost is paid for each unit. A fixed cost is the same total each month or year (turn monthly amounts into a year by × 12). A mixed cost has both parts and must be split. A sunk cost was already paid and is left out.',
+    use: ['All ten cost notes and the $10.00 price (for the commission).'], ignore: ['Expected sales, capacity and tax rate: not needed for these three questions.'],
+    work: TB(['Cost', 'Sort', 'Variable per jar', 'Fixed per year'], [
+      ['Fruit, sugar and pectin', 'Variable', '$2.25', ''], ['Jar, lid and label', 'Variable', '$0.65', ''], ['Kitchen staff, $0.90 per jar filled', '(A) Variable', '$0.90', ''],
+      ['Commission, 6% × $10.00', 'Variable', '$0.60', ''], ['Electricity, $150 a month + $0.10 a jar', '(C) Mixed: split', '$0.10', '$150 × 12 = $1,800'],
+      ['Kitchen rent, $1,800 a month', 'Fixed', '', '$1,800 × 12 = $21,600'], ['Production manager, $3,500 a month', '(B) Fixed', '', '$3,500 × 12 = $42,000'],
+      ['Depreciation', 'Fixed', '', '$9,200'], ['Insurance', 'Fixed', '', '$2,400'], { cls: 'dim', c: ['Market research, paid last spring', '(D) Sunk: leave out', '', ''] },
+      { cls: 't', c: ['Totals', '', '$4.50', '$77,000'] }], 'llrr') +
+      S('Variable per jar', '2.25 + 0.65 + 0.90 + 0.60 + 0.10', '$4.50') + S('Fixed per year', '21,600 + 42,000 + 1,800 + 9,200 + 2,400', '$77,000'),
+    ans: '1.1 (a) <b>A</b> (b) <b>B</b> (c) <b>C</b> (d) <b>D</b> · 1.2 <b>$4.50</b> · 1.3 <b>$77,000</b>',
+    watch: 'The electricity puts $1,800 a year into fixed and $0.10 into variable. The commission is a percent of price, so it is $0.60 a jar.' },
+  { id: 'x14', n: '1.4', t: 'Contribution margin and CM ratio', c: 'CM = price − variable cost per unit',
+    concept: '<b>Contribution margin</b> is what each jar leaves after its own variable costs. It pays fixed costs first; after break-even it is profit. The <b>CM ratio</b> is the same thing per sales dollar.',
+    use: ['Price $10.00 and variable cost per jar $4.50 from 1.2.'],
+    work: S('CM per jar', '$10.00 − $4.50', '$5.50') + S('CM ratio', '$5.50 ÷ $10.00', '55.0%'),
+    ans: '(a) <b>$5.50</b> (b) <b>55.0%</b>', watch: 'Fixed costs never go into CM.' },
+  { id: 'x15', n: '1.5', t: 'Break-even in jars and dollars', c: 'Fixed costs ÷ CM per unit, or ÷ CM ratio',
+    concept: '<b>Break-even</b> is where total CM exactly covers fixed costs and operating income is $0.',
+    use: ['Fixed costs $77,000, CM $5.50, CM ratio 55%.'],
+    work: S('Jars', '$77,000 ÷ $5.50', '14,000') + S('Sales dollars', '$77,000 ÷ 55%  (or 14,000 × $10)', '$140,000') + S('Check', '14,000 × $5.50 − $77,000', '$0'),
+    ans: '(a) <b>14,000</b> (b) <b>$140,000</b>', watch: 'Use CM per unit for units and the CM ratio for dollars.' },
+  { id: 'x16', n: '1.6', t: 'Units for a target profit after tax', c: 'Pre-tax = after-tax ÷ (1 − tax rate)',
+    concept: 'Taxes take 25% of profit, so the company must earn more than $16,500 before tax. Convert to pre-tax profit, add it to fixed costs, and divide by CM.',
+    use: ['After-tax target $16,500, tax rate 25%, fixed $77,000, CM $5.50.'],
+    work: S('Pre-tax profit', '$16,500 ÷ (1 − 0.25)', '$22,000') + S('Jars', '($77,000 + $22,000) ÷ $5.50', '18,000') + S('Check', '18,000 × $5.50 − $77,000 = $22,000; tax $5,500', '$16,500 after tax'),
+    ans: '<b>18,000</b> jars', watch: 'Multiplying $16,500 by 0.75 gives $12,375, which is wrong. Divide.' },
+  { id: 'x17', n: '1.7', t: 'Margin of safety', c: 'Expected sales − break-even sales',
+    concept: 'The <b>margin of safety</b> is how far sales can fall before the company hits break-even.',
+    use: ['Expected 25,000 jars at $10.00, break-even sales $140,000.'],
+    work: S('Expected sales', '25,000 × $10.00', '$250,000') + S('MOS dollars', '$250,000 − $140,000', '$110,000') + S('MOS %', '$110,000 ÷ $250,000', '44.0%') + S('Check', '11,000 jars × $5.50 = operating income', '$60,500'),
+    ans: '(a) <b>$110,000</b> (b) <b>44.0%</b>', watch: 'Divide by expected sales, not break-even sales.' },
+  { id: 'x18', n: '1.8', t: 'Degree of operating leverage', c: 'DOL = total CM ÷ operating income',
+    concept: '<b>Operating leverage</b> shows how much operating income moves for a given change in sales. The % change in income = DOL × % change in sales.',
+    use: ['Expected 25,000 jars, CM $5.50, fixed $77,000.'],
+    work: S('Total CM', '25,000 × $5.50', '$137,500') + S('Operating income', '$137,500 − $77,000', '$60,500') + S('DOL', '$137,500 ÷ $60,500', '2.27') +
+      S('Income change', '2.27 × 10%', '22.7%') + S('Check', '27,500 jars: $151,250 − $77,000 = $74,250; ÷ $60,500', '+22.7%'),
+    ans: '(a) <b>2.27</b> (b) <b>22.7%</b>', watch: 'DOL is measured at the expected sales level, not at break-even.' },
+  { id: 'x19', n: '1.9', t: 'Two-product break-even with a fixed mix', c: 'Weighted-average contribution margin',
+    concept: 'With a fixed mix, average the CMs by the share of units each product makes up (the <b>weighted-average CM</b>), divide fixed costs by it, then split the total by the mix.',
+    use: ['Jam CM $5.50; syrup $12.00 − $6.10 = $5.90; mix 3:1 (75% jam, 25% syrup); fixed $112,000.'], ignore: ['The $77,000 fixed costs from the earlier questions. 1.9 gives its own fixed costs.'],
+    work: S('Syrup CM', '$12.00 − $6.10', '$5.90') + S('Weighted-average CM', '$5.50 × 75% + $5.90 × 25%', '$5.60') + S('Total break-even units', '$112,000 ÷ $5.60', '20,000') +
+      S('Split', '20,000 × 75% and × 25%', '15,000 jam, 5,000 syrup') + S('Package check', '3 × $5.50 + $5.90 = $22.40; $112,000 ÷ $22.40', '5,000 packages'),
+    ans: '(a) <b>15,000</b> jars (b) <b>5,000</b> bottles', watch: 'A 3:1 mix means 3 of every 4 units are jam: 75%, not 33%.' },
+  { id: 'x110', n: '1.10', t: 'Special order with idle capacity', c: 'Only the revenue and costs that change',
+    concept: 'With idle capacity, a one-time order takes no regular sales away and adds no fixed cost. Count only the added revenue and the costs this order actually causes.',
+    use: ['Capacity 32,000 − expected 25,000 = 7,000 idle jars, enough for 3,000.', 'Variable costs except the commission, plus the $0.20 label and $1,500 setup.'],
+    ignore: ['The $0.60 commission (not paid on this order).', 'All fixed costs. Full cost per jar = $4.50 + $77,000 ÷ 25,000 = $7.58 looks higher than $6.25, but the fixed costs don\'t change.'],
+    work: S('Cost per jar for this order', '2.25 + 0.65 + 0.90 + 0.10 + 0.20 label', '$4.10') + S('CM per jar', '$6.25 − $4.10', '$2.15') + S('Change in income', '3,000 × $2.15 − $1,500', '$4,950'),
+    ans: '(a) <b>$4,950</b> (b) <b>Accept</b>', watch: 'Comparing the $6.25 offer with full cost per jar.' },
+
+  { s: 'Section 2 · Budgeting' },
+  { id: 'x21', n: '2.1', t: 'Units to produce', c: 'Sales + desired ending FG − beginning FG',
+    concept: 'The <b>production budget</b> makes enough to cover this month\'s sales plus the inventory you want left at month end, minus what you start with.',
+    use: ['April sales 8,000; May sales 10,000; ending 15% of next month\'s sales; beginning 1,300.'],
+    work: S('Desired ending FG', '15% × 10,000 (May)', '1,500') + S('Units to produce', '8,000 + 1,500 − 1,300', '8,200'),
+    ans: '<b>8,200</b> bags', watch: 'The 15% applies to May\'s sales, not April\'s.' },
+  { id: 'x22', n: '2.2', t: 'Raw materials purchases and ending raw materials', c: 'Pounds first, then dollars',
+    concept: 'Purchases must cover what production uses plus the materials you want left at month end, minus what you start with. Ending materials are a % of <b>next month\'s production needs</b>.',
+    use: ['Production 8,200; 1.5 lb per bag; $1.20 per lb; May production 10,400; ending 20%; beginning 2,800 lb.'],
+    work: S('Needed for production', '8,200 × 1.5 lb', '12,300 lb') + S('May needs', '10,400 × 1.5 lb', '15,600 lb') + S('Desired ending', '20% × 15,600', '3,120 lb') +
+      S('Pounds to buy', '12,300 + 3,120 − 2,800', '12,620 lb') + S('Purchases $', '12,620 × $1.20', '$15,144') + S('Ending raw materials $', '3,120 × $1.20', '$3,744'),
+    ans: '(a) <b>$15,144</b> (b) <b>$3,744</b>', watch: 'Using May sales (10,000) instead of May production (10,400) for the ending materials.' },
+  { id: 'x23', n: '2.3', t: 'Total manufacturing overhead', c: 'Variable rate × activity + fixed, depreciation included',
+    concept: '<b>Manufacturing overhead</b> is every factory cost other than direct materials and direct labor. Factory depreciation is included.',
+    use: ['8,200 bags × 0.05 hr; $6.00 per labor-hour; the four factory fixed costs.'], ignore: ['Sales office rent and delivery van depreciation: selling costs, already inside the $9,000 S&A.'],
+    work: S('Direct labor-hours', '8,200 × 0.05', '410') + S('Variable overhead', '410 × $6.00', '$2,460') + S('Fixed overhead', '4,500 + 3,600 + 1,650 + 500', '$10,250') + S('Total', '$2,460 + $10,250', '$12,710'),
+    ans: '<b>$12,710</b>', watch: 'Depreciation stays in overhead here. It comes out only in a cash budget.' },
+  { id: 'x24', n: '2.4', t: 'Unit product cost (absorption costing)', c: 'DM + DL + variable OH + fixed OH per unit',
+    concept: '<b>Absorption costing</b> puts every manufacturing cost into each unit, including fixed overhead spread over the units produced.',
+    use: ['1.5 lb × $1.20; 0.05 hr × $20; 0.05 hr × $6; fixed overhead $10,250 ÷ 8,200 bags produced.'],
+    work: S('Direct materials', '1.5 × $1.20', '$1.80') + S('Direct labor', '0.05 × $20.00', '$1.00') + S('Variable overhead', '0.05 × $6.00', '$0.30') + S('Fixed overhead', '$10,250 ÷ 8,200', '$1.25') + S('Unit product cost', '1.80 + 1.00 + 0.30 + 1.25', '$4.35'),
+    ans: '<b>$4.35</b>', watch: 'Divide fixed overhead by units produced (8,200), not units sold (8,000).' },
+  { id: 'x25', n: '2.5', t: 'Ending finished goods, cost of goods sold, operating income', c: 'Units × unit product cost',
+    concept: 'The unit product cost prices both the bags left at month end and the bags sold. Operating income subtracts selling and administrative costs from gross margin.',
+    use: ['Unit cost $4.35; ending 1,500 bags; 8,000 sold at $7.50; S&A $0.40 per bag sold + $9,000.'],
+    work: S('Ending finished goods', '1,500 × $4.35', '$6,525') + S('Cost of goods sold', '8,000 × $4.35', '$34,800') +
+      TB(['Budgeted income statement, April', 'Amount'], [['Sales (8,000 × $7.50)', '$60,000'], ['Cost of goods sold', '34,800'], { cls: 't', c: ['Gross margin', '25,200'] }, ['Variable selling (8,000 × $0.40)', '3,200'], ['Fixed selling and administrative', '9,000'], { cls: 't', c: ['Operating income', '$13,000'] }], 'lr'),
+    ans: '(a) <b>$6,525</b> (b) <b>$34,800</b> (c) <b>$13,000</b>', watch: 'Adding the sales office rent and van depreciation again: they are already in the $9,000.' },
+  { id: 'x26', n: '2.6', t: 'Cash collections over three months', c: 'Each month collects pieces of three months of sales',
+    concept: 'August collects 30% of August sales, 60% of July sales and 10% of June sales.',
+    work: S('From August', '30% × $60,000', '$18,000') + S('From July', '60% × $50,000', '$30,000') + S('From June', '10% × $40,000', '$4,000') + S('Total', '', '$52,000'),
+    ans: '<b>C</b> ($52,000)', watch: '(B) $48,000 swaps the 30% and 10% or leaves out June. (E) $60,000 is August\'s sales, not its collections.' },
+  { id: 'x27', n: '2.7', t: 'Cash vs non-cash payments', c: 'Depreciation is not cash; buying equipment is',
+    concept: 'The cash budget counts only money that leaves the bank. Depreciation is an expense with no payment. A mixer bought for cash is a payment even though it is not an expense this month.',
+    work: S('Wages', '', '$12,000') + S('Rent', '', '$3,000') + S('Mixer bought for cash', '', '$8,000') + S('Depreciation', 'not cash', '$0') + S('Total', '', '$23,000'),
+    ans: '<b>D</b> ($23,000)', watch: '(E) $25,500 adds depreciation. (B) $15,000 leaves out the mixer.' },
+  { id: 'x28', n: '2.8', t: 'Line-of-credit borrowing', c: 'Shortfall rounded up to the next $1,000',
+    concept: 'If cash before financing is below the minimum, borrow enough to reach it. Because the bank lends in $1,000 steps, round up.',
+    work: S('Cash before financing', '$9,400 + $52,000 − $66,300', '−$4,900') + S('Shortfall', '$10,000 − (−$4,900)', '$14,900') + S('Borrow', 'round up', '$15,000') + S('Ending cash', '−$4,900 + $15,000', '$10,100'),
+    ans: '<b>E</b> ($15,000)', watch: '(D) $14,900 is not a multiple of $1,000. (C) $14,000 leaves cash at $9,100, under the minimum. (A) $4,900 only gets cash back to zero.' },
+
+  { s: 'Section 3 · Performance evaluation' },
+  { id: 'x31', n: '3.1', t: 'Flexible budget at actual volume', c: 'Planned per-unit amounts × actual units',
+    concept: 'The <b>flexible budget</b> shows what revenue and costs should have been for the 23,000 bags actually sold, using the plan\'s price and cost per bag. Fixed costs stay at the planned amount.',
+    use: ['Actual units 23,000; planned price $4.00; planned variable cost $1.60; planned fixed $22,000.'], ignore: ['Actual revenue and costs. They are compared with the flexible budget, not used to build it.'],
+    work: S('Revenue', '23,000 × $4.00', '$92,000') + S('Variable costs', '23,000 × $1.60', '$36,800') + S('Fixed costs', 'planned amount', '$22,000') + S('Operating income', '$92,000 − $36,800 − $22,000', '$33,200'),
+    ans: '(a) <b>$92,000</b> (b) <b>$36,800</b> (c) <b>$33,200</b>', watch: 'Using actual price or actual cost per bag.' },
+  { id: 'x32', n: '3.2–3.3', t: 'Sales-volume and flexible-budget variances', c: 'Flexible − planning; actual − flexible',
+    concept: 'The <b>sales-volume variance</b> (flexible − planning) is caused only by selling 3,000 more bags. The <b>flexible-budget variance</b> (actual − flexible) comes from price and spending. F if it raises income, U if it lowers it.',
+    work: TB(['', 'Planning', 'Sales-volume variance', 'Flexible', 'Flexible-budget variance', 'Actual'], [
+      ['Bags', '20,000', '', '23,000', '', '23,000'],
+      ['Revenue', '$80,000', '<span class="F">$12,000 F</span>', '$92,000', '<span class="U">$2,300 U</span>', '$89,700'],
+      ['Variable costs', '32,000', '<span class="U">4,800 U</span>', '36,800', '<span class="U">2,300 U</span>', '39,100'],
+      ['Contribution margin', '48,000', '<span class="F">7,200 F</span>', '55,200', '<span class="U">4,600 U</span>', '50,600'],
+      ['Fixed costs', '22,000', '0', '22,000', '<span class="U">800 U</span>', '22,800'],
+      { cls: 't', c: ['Operating income', '$26,000', '<span class="F">$7,200 F</span>', '$33,200', '<span class="U">$5,400 U</span>', '$27,800'] }], 'lrrrrr') +
+      S('Why revenue is U', 'actual price $89,700 ÷ 23,000 = $3.90, below $4.00', '') + S('Why variable costs are U', '$39,100 ÷ 23,000 = $1.70, above $1.60', ''),
+    ans: '3.2 (a) <b>$12,000 F</b> (b) <b>$4,800 U</b> (c) <b>$7,200 F</b> · 3.3 (a) <b>$2,300 U</b> (b) <b>$2,300 U</b> (c) <b>$5,400 U</b>',
+    watch: 'Higher costs are U even though the number is "bigger". The 3.3(c) income variance also includes the $800 U on fixed costs.' },
+  { id: 'x34', n: '3.4', t: 'Which variance judges the manager', c: 'The flexible-budget variance',
+    concept: 'The flexible-budget variance compares actual results with what 23,000 bags should have earned and cost, so volume is taken out and only price and spending are left. The $4,800 U sales-volume variance on costs just reflects selling more bags.',
+    ans: '<b>B</b>' },
+  { id: 'x35', n: '3.5', t: 'Operating income vs net income', c: 'Stop before gains, interest and taxes',
+    concept: '<b>Operating income</b> is sales minus the costs of running the business. ROI and residual income use operating income, not net income.',
+    use: ['Sales, cost of goods sold, selling and administrative expenses.'], ignore: ['Gain on sale of land $40,000, interest $25,000, income tax $93,750, net income $281,250.'],
+    work: S('Operating income', '$3,600,000 − $2,160,000 − $1,080,000', '$360,000'),
+    ans: '<b>$360,000</b>', watch: 'Starting from net income ($281,250) or income before taxes ($375,000).' },
+  { id: 'x36', n: '3.6', t: 'Average operating assets', c: '(Beginning + ending operating assets) ÷ 2',
+    concept: '<b>Operating assets</b> are the assets used to run the division: cash, receivables, inventory, plant and equipment. Assets not used in operations are left out.',
+    use: ['Cash, accounts receivable, inventory, plant and equipment.'], ignore: ['Land held for a future plant and marketable securities.'],
+    work: S('Beginning', '120,000 + 300,000 + 260,000 + 1,220,000', '$1,900,000') + S('Ending', '140,000 + 340,000 + 300,000 + 1,320,000', '$2,100,000') + S('Average', '($1,900,000 + $2,100,000) ÷ 2', '$2,000,000'),
+    ans: '<b>$2,000,000</b>', watch: 'Using total assets ($2,250,000 and $2,450,000) includes the land and securities.' },
+  { id: 'x37', n: '3.7', t: 'Division ROI and residual income', c: 'ROI = OI ÷ average assets; RI = OI − hurdle × assets',
+    concept: '<b>ROI</b> is return as a percent of the assets used; it also equals margin × turnover. <b>Residual income</b> is income above the company\'s required return in dollars.',
+    work: S('ROI', '$360,000 ÷ $2,000,000', '18.0%') + S('Same by parts', 'margin 10.0% (360,000 ÷ 3,600,000) × turnover 1.80', '18.0%') +
+      S('Required return', '12% × $2,000,000', '$240,000') + S('Residual income', '$360,000 − $240,000', '$120,000'),
+    ans: '(a) <b>18.0%</b> (b) <b>$120,000</b>' },
+  { id: 'x38', n: '3.8', t: 'The packaging line on its own', c: 'Its own income and its own investment',
+    work: S('ROI', '$75,000 ÷ $500,000', '15.0%') + S('Residual income', '$75,000 − 12% × $500,000', '$15,000'),
+    concept: 'Judge the investment by itself first: its added income over its cost.',
+    ans: '(a) <b>15.0%</b> (b) <b>$15,000</b>' },
+  { id: 'x39', n: '3.9', t: 'When ROI and residual income disagree', c: 'Manager paid on ROI vs what is best for the company',
+    concept: 'The packaging line earns 15%: above the 12% hurdle, but below the division\'s 18%. Adding it pulls the division\'s ROI down, so a manager paid on ROI turns it down, even though it adds residual income for the company.',
+    work: S('Division ROI with line', '($360,000 + $75,000) ÷ ($2,000,000 + $500,000)', '17.4%') + S('Manager', '17.4% is below 18.0%: ROI falls', 'Reject') +
+      S('Company', '15.0% beats 12%: RI is positive', 'Accept') + S('Division RI with line', '$435,000 − 12% × $2,500,000', '$135,000') + S('Check', '$120,000 + $15,000', '$135,000'),
+    ans: '(a) <b>Reject</b> (b) <b>Accept</b> (c) <b>$135,000</b>', watch: 'For (a), compare with the division\'s current ROI, not with the hurdle.' },
+  { id: 'x310', n: '3.10–3.11', t: 'Responsibility centers', c: 'Decide by what the manager controls',
+    concept: '<b>Cost center</b>: costs only; judged on actual costs vs budget. <b>Profit center</b>: revenue and costs; judged on operating income. <b>Investment center</b>: revenue, costs and the investment in assets; judged on ROI or residual income.',
+    work: S('Lab manager', 'controls costs only', '(A) Cost center') + S('Booth manager', 'prices and costs, no equipment', '(B) Profit center') + S('Division president', 'decides on the $500,000 line', '(C) Investment center') + S('Measure', 'investment center', '(C) ROI or RI'),
+    ans: '3.10 (a) <b>A</b> (b) <b>B</b> (c) <b>C</b> · 3.11 <b>C</b>' },
+
+  { s: 'Section 4 · Relevant costs and decisions' },
+  { id: 'x41', n: '4.1', t: 'Situation 1 is make or buy', c: 'Supplier price vs costs you would avoid',
+    concept: 'A supplier offers something you now make. Compare the supplier\'s price with the costs that would go away if you stopped making it. Allocated fixed costs that continue are not avoided.',
+    use: ['Materials, labor, variable overhead, and the $4,000 supervisor who would be let go.'], ignore: ['The other $6,000 of allocated building cost: it continues either way.'],
+    work: S('Cost to make (avoidable)', '10,000 × ($1.10 + $0.60 + $0.30) + $4,000', '$24,000') + S('Cost to buy', '10,000 × $2.50', '$25,000') + S('Change if bought', '$24,000 − $25,000', '−$1,000'),
+    ans: '(a) <b>−$1,000</b> (b) <b>Make</b>', watch: 'The $3.00 full cost makes $2.50 look cheaper, but $0.60 of each $1.00 of fixed overhead never goes away.' },
+  { id: 'x42', n: '4.2', t: 'Situation 2 is keep or drop', c: 'CM lost vs fixed costs actually eliminated',
+    concept: 'Dropping a line loses all of its contribution margin and saves only the fixed costs that end with it. Allocated overhead stays and moves to other lines.',
+    work: S('CM lost', '$120,000 − $78,000', '$42,000') + S('Fixed costs saved', 'lease and cook', '$30,000') + S('Change if dropped', '$30,000 − $42,000', '−$12,000'),
+    ans: '(a) <b>−$12,000</b> (b) <b>Keep</b>', watch: 'The reported $6,000 loss includes $18,000 of overhead that would not go away.' },
+  { id: 'x43', n: '4.3', t: 'Situation 3 is sell now or process further', c: 'Extra revenue vs extra cost; the roasting cost is sunk',
+    concept: 'The $9,000 roasting cost is already spent and is the same either way. Compare only the added revenue from processing with the added cost of processing.',
+    work: S('Extra revenue', '6,000 × ($7.60 − $5.00)', '$15,600') + S('Extra cost', '6,000 × $2.00 + $1,800', '$13,800') + S('Change', '$15,600 − $13,800', '$1,800'),
+    ans: '(a) <b>$1,800</b> (b) <b>Process further</b>', watch: 'Subtracting the $9,000 roasting cost.' },
+  { id: 'x44', n: '4.4', t: 'Situation 4 is a constrained resource', c: 'Rank by CM per oven hour',
+    concept: 'Oven time is scarce, so rank products by <b>CM per oven hour</b>, then fill each one\'s demand in that order until the 590 hours run out.',
+    ignore: ['The $3.00 allocated fixed cost: fixed costs don\'t change with the mix.'],
+    work: TB(['Product', 'CM per unit', 'Oven hrs', 'CM per hour', 'Rank', 'Make', 'Hours used'], [
+      ['Scones', '$18 − $9 = $9', '0.5', '$18.00', '1', '400', '200'], ['Bread', '$15 − $6 = $9', '0.75', '$12.00', '2', '400', '300'], ['Fruit pies', '$24 − $12 = $12', '1.5', '$8.00', '3', '60', '90'],
+      { cls: 't', c: ['Total', '', '', '', '', '', '590'] }], 'lrrrrrr') +
+      S('Hours left for pies', '590 − 200 − 300', '90') + S('Pies', '90 ÷ 1.5', '60') + S('Total CM', '400 × $9 + 400 × $9 + 60 × $12', '$7,920'),
+    ans: '(a) <b>A</b> (scones) (b) <b>60</b> (c) <b>$7,920</b>', watch: 'Pies have the biggest CM per unit ($12), but they use the most oven time, so they come last.' },
+  { id: 'x45', n: '4.5', t: 'Situation 5 is a bottleneck', c: 'The slowest step sets output',
+    concept: 'The line can only move as fast as its slowest step, the <b>bottleneck</b>. Extra capacity elsewhere adds nothing. Extra capacity at the bottleneck helps until the next-slowest step takes over.',
+    work: S('Bottleneck', 'baking, 250 bags an hour', '(B)') + S('Output now', '250 × 8 hours', '2,000') + S('Packing machine', 'packing isn\'t the bottleneck', '0 change') +
+      S('Second oven', 'baking 250 + 120 = 370; cooling (300) is now slowest', '300 × 8 = 2,400'),
+    ans: '(a) <b>B</b> (b) <b>2,000</b> (c) <b>0</b> (d) <b>2,400</b>', watch: '370 × 8 = 2,960 is wrong: cooling caps the line at 300 an hour.' },
+];
+
+/* ---------- render explanations ---------- */
+(function () {
+  const list = document.getElementById('xlist');
+  let html = '';
+  X.forEach(x => {
+    if (x.s) { html += `<h3 class="xsec">${x.s}</h3>`; return; }
+    html += `<details class="x" id="${x.id}"><summary><span class="xn">${x.n}</span><span><span class="xt">${x.t}</span><span class="xc">${x.c}</span></span></summary><div class="xb">` +
+      `<div class="concept"><b>The idea.</b> ${x.concept}</div>` +
+      (x.use ? `<h5>Facts to use</h5><ul>${x.use.map(u => `<li>${u}</li>`).join('')}</ul>` : '') +
+      (x.ignore ? `<h5>Facts to leave out</h5><ul>${x.ignore.map(u => `<li>${u}</li>`).join('')}</ul>` : '') +
+      (x.work ? `<h5>Work it out</h5>${x.work}` : '') +
+      `<div class="ans">Answer: ${x.ans}</div>` + (x.watch ? `<div class="watch"><b>Watch out:</b> ${x.watch}</div>` : '') + '</div></details>';
+  });
+  list.innerHTML = html;
+  document.getElementById('openAll').onclick = () => document.querySelectorAll('details.x').forEach(d => { d.open = true; });
+  document.getElementById('closeAll').onclick = () => document.querySelectorAll('details.x').forEach(d => { d.open = false; });
+})();
+
+/* ---------- render answer sheet ---------- */
+(function () {
+  const sheet = document.getElementById('sheet');
+  let html = '';
+  KEY.forEach((k, i) => {
+    if (k.s) { html += `<div class="secn">${k.s}</div>`; return; }
+    const [box, label, type, , ch] = k, id = 'a' + i;
+    let ctl;
+    if (type === 'ch') ctl = `<select id="${id}"><option value="">Choose</option>${ch.map(o => `<option>${o}</option>`).join('')}</select>`;
+    else if (type === 'var') ctl = `<input id="${id}" inputmode="decimal" autocomplete="off"><select id="${id}fu" aria-label="F or U"><option value="">F/U</option><option>F</option><option>U</option></select>`;
+    else ctl = `<input id="${id}" ${box === '4.1a' || box === '4.2a' || box === '4.3a' || box === '1.10a' ? '' : 'inputmode="decimal"'} autocomplete="off">`;
+    const tag = type === 'ch' ? '' : type === 'var' ? '[$] + F/U' : TAG[type];
+    html += `<div class="row" data-i="${i}"><span class="bx">${box}</span><label class="lb" for="${id}">${label} <span class="tag">${tag}</span></label><span class="ctl">${ctl}</span><span class="fb"></span></div>`;
+  });
+  sheet.innerHTML = html;
+  const show = (k, v) => {
+    const [, , type, a] = k;
+    if (type === 'ch') return a;
+    if (type === 'var') return F.usd0(a[0]) + ' ' + a[1];
+    return F[type](a);
+  };
+  document.getElementById('check').onclick = () => {
+    let ok = 0, n = 0;
+    KEY.forEach((k, i) => {
+      if (k.s) return;
+      n++;
+      const [, , type, a, , xid] = k, row = sheet.querySelector(`.row[data-i="${i}"]`), inp = row.querySelector('input,select');
+      let good;
+      if (type === 'ch') good = inp.value === a;
+      else if (type === 'var') { const u = Math.abs(parseNum(inp.value)); good = Number.isFinite(u) && Math.abs(u - a[0]) <= 0.5 && row.querySelector('select').value === a[1]; }
+      else { let u = parseNum(inp.value); if (type === 'pct1') u /= 100; good = Number.isFinite(u) && Math.abs(u - a) <= TOL[type] + 1e-9; }
+      if (good) ok++;
+      row.classList.toggle('ok', good); row.classList.toggle('no', !good);
+      row.querySelector('.fb').innerHTML = good ? '' : `Answer: <b>${show(k)}</b> · <a href="#${xid}" data-x="${xid}">how to get it</a>`;
+    });
+    document.getElementById('score').textContent = `${ok} of ${n} correct`;
+  };
+  document.getElementById('clear').onclick = () => {
+    sheet.querySelectorAll('input').forEach(x => { x.value = ''; });
+    sheet.querySelectorAll('select').forEach(x => { x.value = ''; });
+    sheet.querySelectorAll('.row').forEach(r => { r.classList.remove('ok', 'no'); const f = r.querySelector('.fb'); if (f) f.innerHTML = ''; });
+    document.getElementById('score').textContent = '';
+  };
+  sheet.addEventListener('click', e => {
+    const a = e.target.closest('a[data-x]');
+    if (!a) return;
+    e.preventDefault();
+    const d = document.getElementById(a.dataset.x);
+    d.open = true; d.scrollIntoView({ block: 'start' });
+  });
+})();
+</script>
+</body>
+</html>
